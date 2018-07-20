@@ -32,6 +32,24 @@
     * ConcreateObserver implements the Observer interface. 
     * Each observer registers with a concrete subject to receive updates.
 
+## Implementing Observer Pattern
+* The three key methods in the Subject interface are:
+    * **subscribeObserver**, which is used to subscribe/register  observers so that if there is a change in the state of the subject, all these observers should get notified.
+    * **unSubscribeObserver**, which is used to unsubscribe observers so that if there is a change in the state of the subject, this unsubscribed observer should not get notified.
+    * **notifyObservers**, this method notifies the registered observers when there is a change in the state of the subject.
+
+* The three key methods in the Observer interface are:
+    * **update()** , method is called by the subject on the observer in order to notify it, when there is a change in the state of the subject.
+    * **subscribe()** , method is used to subscribe itself with the subject.
+    * **unsubscribe()** , method is used to unsubscribe itself with the subject.
+* **ConcreteSubject** 
+    * It implements the Subject interface and its key methods
+    * It also stores the reference to the observers registered to it(observers is stored as list vs.).
+
+* **ConcreateObserver** 
+    * It implements the Subject interface and its key methods
+    * It also stores the reference to the subject it subscribed
+
 ## Problem which is solved by Observer Pattern:
 
 * we need one part of our application updated with the status of some other part of the application. 
