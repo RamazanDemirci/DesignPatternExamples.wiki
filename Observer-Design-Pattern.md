@@ -48,7 +48,7 @@
 
 * **ConcreateObserver** 
     * It implements the Subject interface and its key methods
-    * On request, It can stores the reference to the subject it subscribed
+    * If desired, It can stores the reference to the subject it subscribed
 
 ## Problem which is solved by Observer Pattern:
 
