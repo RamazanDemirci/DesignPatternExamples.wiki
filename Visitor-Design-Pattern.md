@@ -57,8 +57,7 @@
 * Many distinct and unrelated operations need to be performed on node objects.
 * You want to avoid "polluting" the node classes with these operations. 
 
-
-    **references : **
+    **references :**
 
     https://www.javacodegeeks.com/2013/08/visitor-design-pattern-in-java-example-tutorial.html
     https://dzone.com/articles/design-patterns-visitor
